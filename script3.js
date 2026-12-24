@@ -1,5 +1,5 @@
 const certificateData = {
-            "GACTNC001": {
+            "GATINC001": {
                 studentName: "AMRITHESH R KRISHNA",
                 certificateType: "COURSE",
                 courseName: "NETWORKING",
