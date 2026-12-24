@@ -1,9 +1,9 @@
 const certificateData = {
-            "GACTISDA001": {
-                studentName: "YUVARAJ R",
-                certificateType: "INTERNSHIP",
-                courseName: "DATA ANALYTICS",
-                courseDuration: "02/02/2025 TO 16/02/2025"
+            "GACTNC001": {
+                studentName: "AMRITHESH R KRISHNA",
+                certificateType: "COURSE",
+                courseName: "NETWORKING",
+                courseDuration: "30/11/2026 TO 24/12/2026"
             },
         };
 
